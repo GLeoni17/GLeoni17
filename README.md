@@ -1,5 +1,9 @@
 <div align="center">
-  <!-- Dica: aqui entra um banner customizado (ex: hélice de DNA com estética Monado/Ether) -->
+
+  <div align="center">
+    <img src="./monado.png" width="70%" alt="Monado" />
+  </div>
+  
   <h1>🧬 Gabriel Leoni Duarte</h1>
   <h3><i>"The future doesn't belong to you... it's ours to model."</i></h3>
   <p>M.Sc. Candidate in Computer Science @ UNESP | AI, Causal Inference & Bioinformatics</p>
