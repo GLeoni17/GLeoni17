@@ -1,12 +1,14 @@
 <div align="center">
 
-  <div align="center">
-    <img src="./monado.png" width="70%" alt="Monado" />
-  </div>
+  
   
   <h1>🧬 Gabriel Leoni Duarte</h1>
   <h3><i>"The future doesn't belong to you... it's ours to model."</i></h3>
   <p>M.Sc. Candidate in Computer Science @ UNESP | AI, Causal Inference & Bioinformatics</p>
+
+  <div align="center">
+    <img src="./monado.png" width="50%" alt="Monado" />
+  </div>
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SEU-PERFIL)
   [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/)
