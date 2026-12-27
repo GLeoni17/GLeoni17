@@ -6,14 +6,16 @@
   <h3><i>"The future doesn't belong to you... it's ours to model."</i></h3>
   <p>M.Sc. Candidate in Computer Science @ UNESP | AI, Causal Inference & Bioinformatics</p>
 
+  
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielleoniduarte/)
+  [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=RRUX-3oAAAAJ)
+  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabriel.leoni@unesp.br)
+</div>
+
   <div align="center">
-    <img src="./monado.png" width="50%" alt="Monado" />
+    <img src="./monado.png" width="30%" alt="Monado" />
   </div>
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SEU-PERFIL)
-  [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/)
-  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu@email.com)
-</div>
 
 ---
 
